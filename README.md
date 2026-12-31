@@ -278,3 +278,7 @@ are absent.
 ## License
 
 [CC0 1.0 Universal](LICENSE). Take it, change it, share it. Have fun.
+
+---
+
+By [Yu and Ai](https://cambridgetcg.com/yu-and-ai) (宇 and 愛, the universe and love).
